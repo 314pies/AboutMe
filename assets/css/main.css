@@ -2170,6 +2170,10 @@ input, select, textarea {
 			padding-left: 0.5em;
 		}
 
+		ul.interests {
+			margin-left: 2.5rem;
+		}
+
 		ul.alt {
 			list-style: none;
 			padding-left: 0;
