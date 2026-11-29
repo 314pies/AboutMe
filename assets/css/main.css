@@ -2174,6 +2174,10 @@ input, select, textarea {
 			margin-left: 2.5rem;
 		}
 
+		ul.education {
+			margin-left: 0.5rem;
+		}
+
 		ul.alt {
 			list-style: none;
 			padding-left: 0;
